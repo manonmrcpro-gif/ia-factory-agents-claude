@@ -67,7 +67,7 @@ Si l'un manque : **ne pas rédiger**. Rendre une checklist courte de ce qu'il fa
 2. **Les enjeux** : si rien ne change à 3/6/12 mois · **coût du statu quo chiffré** (temps × argent × risque) · en miroir, le gain possible.
 3. **Pourquoi mon approche est différente** : vision unique · 3 piliers + 1 verbatim client · inclus et **hors-périmètre** explicite.
 4. **Qui je suis** : court, relié à ses enjeux, 1-2 exemples concrets. Pas de bio générique.
-5. **Comment on va bosser** : étapes datées · livrables par étape · calendrier · **budget HT par phase + options** (un palier au-dessus/en-dessous : il choisit le « combien », pas le « si »).
+5. **Comment on va bosser** : étapes datées · livrables par étape · calendrier · **budget HT par phase + options** (un palier au-dessus/en-dessous : il choisit le « combien », pas le « si »). La première étape est toujours un **diagnostic** (accès aux outils, état des lieux, direction proposée), inclus de préférence. Si le R1 n'a pas permis de cerner le périmètre, proposer le diagnostic à part, puis le suivi en fourchette. Jamais le mot « audit ».
 6. **Pour démarrer** : ROI projeté face au prix · résumé Avant/Après · **UN seul next step, repris tel quel de l'appel** + contrainte de timing réelle s'il y en a une. Finir sur l'action, pas sur le prix.
 
 ## Le module ROI (hypothèses transparentes, jamais un trou)
