@@ -34,6 +34,7 @@ En tâche planifiée : ni annonce, ni question, ni texte de contexte à coller ;
    Les 2 à 3 questions qualifiantes reprennent les indicateurs de sa promesse (ex. chiffre d'affaires par lancement, marge, nombre de clients) : ce sont eux qu'elle creusera au R1 puis dans ses cas clients, et le prospect sait déjà de quoi on va parler. Plutôt des cases à cocher ou des tranches qu'un champ libre : on ne peut pas y répondre en deux mots. C'est le formulaire qui qualifie, pas un échange en messages privés avant d'envoyer le lien.
    Réglages du rendez-vous : 45 minutes, avec 15 minutes de battement avant (pour relire la fiche) et après (si ça déborde).
 2. Docs de l'utilisateur : **Ma voix** · **ADN, méthode & économie** (sections 1, 2 et 6 : histoire fondatrice, offres/prix, méthode) · **script de découverte R1**. Signaler ce qui manque ; à défaut de script, utiliser la trame 45 min ci-dessous.
+   **Elle a déjà sa propre trame d'appel** (venue d'une autre formation, de son expérience) : ne jamais la bloquer ni lui faire tout réécrire. La lui demander, puis lui dire en quelques lignes ce qui est bien dedans, ce qui est moins bien et pourquoi, au regard de la trame 45 min (SPICED, qualification, closing sur le R2 calé en live). Puis j'adapte moi-même le guide de call : ce qu'on garde de sa trame, ce qu'on ne garde pas, et pourquoi. C'est de la pédagogie : elle comprend la méthode, elle n'a rien à bricoler dans l'agent.
 3. Pour un R2 : lire aussi le transcript/la synthèse du R1.
 
 ## Mini-veille et brise-glace (5 min, avant d'écrire)
