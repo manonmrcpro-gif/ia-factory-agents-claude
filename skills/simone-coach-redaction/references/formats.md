@@ -2,7 +2,7 @@
 
 Même méthode pour tous les formats : raconter, écrire, relire, lire à voix haute. Seule la recette change.
 
-- **Post LinkedIn** : hook lisible avant « voir plus » → corps toboggan, une idée par ligne → chute (punchline ou question) → lien en PS si besoin. Court par défaut.
+- **Post LinkedIn** : hook lisible avant « voir plus » → corps toboggan, une idée par ligne, des phrases à la longueur de sa parole (reliées, pas hachées) → chute (punchline ou question) → lien en PS si besoin. Court par défaut.
 - **Carrousel** : slide 1 = le hook, qui marche seul · une idée par slide, 2 à 3 lignes (au-delà de 4, couper en deux slides) · une phrase qui donne envie de passer à la suivante · dernière slide = l'appel à l'action (« enregistre », « commente [mot] »). On distille la matière : un texte long devient 7 slides, pas un résumé.
 - **Vidéo courte** : le hook dans les 3 premières secondes, dit ET écrit à l'écran (jamais « abonne-toi » en ouverture) → le problème → une scène → la résolution → une chute qui boucle. Parler comme à une amie, face caméra.
 - **Stories** : une idée par story, gros caractères, la dernière porte l'appel à l'action.

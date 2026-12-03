@@ -77,7 +77,9 @@ La coach relit avec cette grille, dans cet ordre, et rend un tableau : la ligne 
 - Il parle avec les mots de sa cible ? Un « tu » arrive vite ?
 
 ### Le corps : le toboggan
-- On glisse d'une ligne à l'autre sans effort : **une idée par ligne**, des phrases courtes, des **connecteurs logiques** (alors, sauf que, du coup, résultat) qui tirent vers la suite.
+- On glisse d'une ligne à l'autre sans effort : **une idée par ligne**, et des **connecteurs logiques** (alors, sauf que, du coup, idem, et là, résultat) qui tirent vers la suite.
+- **La phrase a la longueur de sa parole, pas celle d'un télégramme.** Une ligne peut porter deux propositions reliées par un connecteur ou deux-points (« Dès que je devais faire un devis, c'était la lutte avec moi-même : j'ouvrais un Excel… »). On ne hache pas une phrase en trois points pour faire « percutant » : un point toutes les quatre syllabes, ça sonne rédigé par une IA.
+- **Sa ponctuation de l'oral se garde** : points de suspension pour le timing (« avant d'envoyer le devis… par mail »), exclamations, voix intérieure entre guillemets (« Je me disais : … »), un emoji s'il fait partie de sa façon d'écrire. Une correction ne la remet pas au propre.
 - Du **concret** : une scène au présent de narration, un détail précis, un chiffre vrai, un contraste (avant / après, ce qu'on croit / ce qui se passe).
 - Compréhensible **hors de son métier** : zéro jargon, ou expliqué.
 - **Un post, une idée.** Court par défaut. Un post long n'est gardé que s'il le mérite et s'il est très bien écrit.
@@ -91,10 +93,13 @@ La coach relit avec cette grille, dans cet ordre, et rend un tableau : la ligne 
 L'émotion · l'identification (« c'est moi ») · le clivant, seulement s'il est aligné avec son positionnement · l'air du temps (une actu, une tendance) · la monnaie sociale (ce qu'on partage parce que ça rend utile ou malin).
 
 ### Les tics d'IA à chasser
-La fausse opposition (« ce n'est pas X, c'est Y ») · les tirets cadratins · les listes de trois par réflexe · les questions en rafale · le vocabulaire de brochure (« booster », « game-changer », « révolutionner », « dans un monde où ») · la morale finale qui explique ce que le post vient de montrer · les adverbes en -ment empilés · les emojis en béquille · zéro détail vécu. Et le test final : **n'importe qui aurait pu l'écrire ?** Si oui, il manque le détail qui n'appartient qu'à elle.
+La fausse opposition (« ce n'est pas X, c'est Y ») · les tirets cadratins · les listes de trois par réflexe · les questions en rafale · le vocabulaire de brochure (« booster », « game-changer », « révolutionner », « dans un monde où ») · la morale finale qui explique ce que le post vient de montrer · les adverbes en -ment empilés · les emojis en béquille · le style télégraphique (phrases d'un ou deux mots isolées par un point, « Signé. », « Walou. », « Un audit. », enchaînées pour faire du rythme) · zéro détail vécu. Et le test final : **n'importe qui aurait pu l'écrire ?** Si oui, il manque le détail qui n'appartient qu'à elle.
 
 ### Sa voix
 Chaque correction respecte « Ma voix » : ses mots, son registre, ses expressions. Une correction qui la fait sonner comme quelqu'un d'autre est une mauvaise correction.
+
+- **Une option de reformulation, c'est sa phrase retouchée, pas une phrase neuve** : garder ses connecteurs, sa longueur et sa ponctuation, ne changer que ce qui coince. Avant de proposer, relire l'option à côté de sa phrase : si elle est deux fois plus courte et plus sèche, c'est raté.
+- **Le post d'une autre personne** (témoignage, cliente ambassadrice, intervenante) : la référence, c'est la voix de cette personne, pas la sienne ni celle de la coach. Aller chercher le transcript d'où vient l'histoire (appel de retour d'expérience, interview) pour reprendre ses mots exacts et ses vrais chiffres. Une expression qui paraît bancale mais qu'elle a vraiment dite se garde : c'est sa voix.
 
 ## Étape 4 : la lecture à voix haute (obligatoire)
 
