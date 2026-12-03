@@ -29,7 +29,7 @@ RÉSULTAT PAR PROFIL (un bloc par profil)
 PAGE DU QUIZ
 Accueil : promesse … · bénéfice … · réassurance (gratuit, X minutes) · bouton « … »
 Questions (8 à 10, à cocher) : …
-Écran résultat : premières lignes … + reste flouté → formulaire Brevo
+Écran résultat : profil + axe le plus faible + cadeau offert en clair, reste flouté → formulaire Brevo
 Nom de domaine : [oui / non]
 Après le formulaire, avec nom de domaine : récap en 2-3 lignes · « ton rapport complet t'attend dans ta boîte mail » · lien de prise de rendez-vous
 Après le formulaire, sans nom de domaine : redirection vers la page de résultat (résultat complet du profil) · « je te l'envoie aussi, pense à tes spams » · lien de prise de rendez-vous
