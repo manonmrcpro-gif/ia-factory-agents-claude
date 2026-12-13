@@ -1,6 +1,6 @@
 # IA Factory Agents
 
-Plugin Claude (Cowork / Claude Code) qui regroupe les **15 agents de la Bibliothèque d'agents IA Factory** sous forme de skills, plus l'interview qui crée tes documents de référence. Chaque skill reprend le prompt de l'agent (rôle, méthode, règles, format de sortie), avec les exemples et templates dans `references/`.
+Plugin Claude (Cowork / Claude Code) qui regroupe les **17 agents de la Bibliothèque d'agents IA Factory** sous forme de skills, plus l'interview qui crée tes documents de référence. Chaque skill reprend le prompt de l'agent (rôle, méthode, règles, format de sortie), avec les exemples et templates dans `references/`.
 
 ## Les agents
 
@@ -16,6 +16,8 @@ Plugin Claude (Cowork / Claude Code) qui regroupe les **15 agents de la Biblioth
 | Acquisition Marketing | Simone, ta Coach rédaction (`simone-coach-redaction`) | Te fait raconter, relit ton post (hook, toboggan, chute, tics d'IA), propose des options, te fait lire à voix haute. N'écrit pas à ta place. |
 | Acquisition Marketing | Juliette, ton Lead Magnet (`juliette-lead-magnet`) | Quiz diagnostic, page de capture et 5 emails après l'inscription. |
 | Acquisition Marketing | Serena, tes Cas clients (`serena-cas-clients`) | Transforme une mission réussie en cas client Avant → Pont → Après. |
+| Acquisition Marketing | Suzanne, tes Slides (`suzanne-slides`) | Construit ou reprend un deck qui raconte une histoire : la trame d'abord, un schéma plutôt qu'un mur de texte, une idée par slide, de l'air, des notes orateur. |
+| Acquisition Marketing | Paulette, ton Site et tes visuels (`paulette-site-visuels`) | Crée ou améliore un site, une landing page, un lead magnet ou un visuel pour qu'il soit stylé, animé et qu'il convertisse ; audite, propose, met en place et vérifie le rendu mobile. |
 | Acquisition commerciale | Mireille, ta Veille offres de mission (`mireille-veille-missions`) | Repère les offres de mission sur LinkedIn, Malt et Welcome to the Jungle avec des mots-clés testés en direct, les trie et donne une piste d'angle pour candidater. |
 | Acquisition commerciale | Berthe, ta Préparation RDV découverte (`berthe-preparation-rdv`) | Fiche stratégique + guide de call avant chaque R1. |
 | Acquisition commerciale | Nicole, ton Analyse de call (`nicole-analyse-call`) | Après le RDV : analyse du call, objections, plan d'action commun, mail de suivi, closing. |
