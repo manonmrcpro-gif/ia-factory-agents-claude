@@ -10,8 +10,8 @@
     {
       "name": "ia-factory-agents",
       "source": "./",
-      "description": "Les 17 agents de la bibliothèque IA Factory en skills, plus l'interview qui crée tes documents de référence.",
-      "version": "0.23.3"
+      "description": "Les 18 agents de la bibliothèque IA Factory en skills, plus l'interview qui crée tes documents de référence.",
+      "version": "0.24.0"
     }
   ]
 }

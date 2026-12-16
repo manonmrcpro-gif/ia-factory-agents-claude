@@ -1,6 +1,6 @@
 # IA Factory Agents
 
-Plugin Claude (Cowork / Claude Code) qui regroupe les **17 agents de la Bibliothèque d'agents IA Factory** sous forme de skills, plus l'interview qui crée tes documents de référence. Chaque skill reprend le prompt de l'agent (rôle, méthode, règles, format de sortie), avec les exemples et templates dans `references/`.
+Plugin Claude (Cowork / Claude Code) qui regroupe les **18 agents de la Bibliothèque d'agents IA Factory** sous forme de skills, plus l'interview qui crée tes documents de référence. Chaque skill reprend le prompt de l'agent (rôle, méthode, règles, format de sortie), avec les exemples et templates dans `references/`.
 
 ## Les agents
 
@@ -19,6 +19,7 @@ Plugin Claude (Cowork / Claude Code) qui regroupe les **17 agents de la Biblioth
 | Acquisition Marketing | Suzanne, tes Slides (`suzanne-slides`) | Construit ou reprend un deck qui raconte une histoire : la trame d'abord, un schéma plutôt qu'un mur de texte, une idée par slide, de l'air, des notes orateur. |
 | Acquisition Marketing | Paulette, ton Site et tes visuels (`paulette-site-visuels`) | Crée ou améliore un site, une landing page, un lead magnet ou un visuel pour qu'il soit stylé, animé et qu'il convertisse ; audite, propose, met en place et vérifie le rendu mobile. |
 | Acquisition commerciale | Mireille, ta Veille offres de mission (`mireille-veille-missions`) | Repère les offres de mission sur LinkedIn, Malt et Welcome to the Jungle avec des mots-clés testés en direct, les trie et donne une piste d'angle pour candidater. |
+| Acquisition commerciale | Ninon, ta Prospection (`ninon-prospection`) | Coach de prospection à la main : le cours, ta cible et tes 3 signes, 5 prospects par semaine, le premier message et les relances, le suivi dans Pipeline & Clients. |
 | Acquisition commerciale | Berthe, ta Préparation RDV découverte (`berthe-preparation-rdv`) | Fiche stratégique + guide de call avant chaque R1. |
 | Acquisition commerciale | Nicole, ton Analyse de call (`nicole-analyse-call`) | Après le RDV : analyse du call, objections, plan d'action commun, mail de suivi, closing. |
 | Acquisition commerciale | Nawal, ta Propale (`nawal-propale`) | Proposition commerciale qui fait signer : diagnostic, coût de l'inaction, ROI, un seul next step. |
@@ -32,7 +33,7 @@ Chaque agent suit le même socle : il annonce en démarrant à quoi il sert, où
 ## Les chaînes
 
 - **Contenu** : Aya, ta Voix du client → Coco, ta Stratégie édito → Simone, ta Coach rédaction
-- **Vente** : Juliette, ton Lead Magnet / Mireille, ta Veille offres de mission → Berthe, ta Préparation RDV découverte → Nicole, ton Analyse de call → Nawal, ta Propale
+- **Vente** : Juliette, ton Lead Magnet / Mireille, ta Veille offres de mission / Ninon, ta Prospection → Berthe, ta Préparation RDV découverte → Nicole, ton Analyse de call → Nawal, ta Propale
 - **Delivery** : Tina, ton Transcript → Colette, ta Cheffe de projet → Serena, tes Cas clients
 
 ## Docs de référence attendus
